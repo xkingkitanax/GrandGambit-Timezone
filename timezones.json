@@ -1,0 +1,2265 @@
+[
+  {
+    "id": "au",
+    "label": "🇦🇺 Australia",
+    "description": "Sydney, Brisbane, Perth, Adelaide, Darwin",
+    "zones": [
+      {
+        "id": "Australia/Sydney",
+        "label": "Sydney / NSW / ACT",
+        "description": "New South Wales (most areas)"
+      },
+      {
+        "id": "Australia/Melbourne",
+        "label": "Melbourne / Victoria",
+        "description": "Victoria"
+      },
+      {
+        "id": "Australia/Hobart",
+        "label": "Hobart / Tasmania",
+        "description": "Tasmania"
+      },
+      {
+        "id": "Australia/Brisbane",
+        "label": "Brisbane / Queensland",
+        "description": "Queensland (most areas)"
+      },
+      {
+        "id": "Australia/Adelaide",
+        "label": "Adelaide / South Australia",
+        "description": "South Australia"
+      },
+      {
+        "id": "Australia/Darwin",
+        "label": "Darwin / Northern Territory",
+        "description": "Northern Territory"
+      },
+      {
+        "id": "Australia/Perth",
+        "label": "Perth / Western Australia",
+        "description": "Western Australia (most areas)"
+      },
+      {
+        "id": "Australia/Broken_Hill",
+        "label": "Australia – Broken Hill",
+        "description": "New South Wales (Yancowinna)"
+      },
+      {
+        "id": "Australia/Eucla",
+        "label": "Australia – Eucla",
+        "description": "Western Australia (Eucla)"
+      },
+      {
+        "id": "Australia/Lindeman",
+        "label": "Australia – Lindeman",
+        "description": "Queensland (Whitsunday Islands)"
+      },
+      {
+        "id": "Australia/Lord_Howe",
+        "label": "Australia – Lord Howe",
+        "description": "Lord Howe Island"
+      },
+      {
+        "id": "Indian/Christmas",
+        "label": "Christmas Island – Christmas",
+        "description": "Indian/Christmas"
+      },
+      {
+        "id": "Indian/Cocos",
+        "label": "Cocos (Keeling) Islands – Cocos",
+        "description": "Indian/Cocos"
+      }
+    ]
+  },
+  {
+    "id": "pac_w",
+    "label": "🇳🇿 NZ & Western Pacific",
+    "description": "New Zealand, Fiji, PNG, Guam, island nations",
+    "zones": [
+      {
+        "id": "Pacific/Auckland",
+        "label": "Auckland / most of New Zealand",
+        "description": "most of New Zealand"
+      },
+      {
+        "id": "Pacific/Fiji",
+        "label": "Fiji – Fiji",
+        "description": "Pacific/Fiji"
+      },
+      {
+        "id": "Pacific/Guam",
+        "label": "Guam – Guam",
+        "description": "Pacific/Guam"
+      },
+      {
+        "id": "Pacific/Kwajalein",
+        "label": "Marshall Islands – Kwajalein",
+        "description": "Kwajalein"
+      },
+      {
+        "id": "Pacific/Majuro",
+        "label": "Marshall Islands – Majuro",
+        "description": "most of Marshall Islands"
+      },
+      {
+        "id": "Pacific/Chuuk",
+        "label": "Micronesia – Chuuk",
+        "description": "Chuuk/Truk, Yap"
+      },
+      {
+        "id": "Pacific/Kosrae",
+        "label": "Micronesia – Kosrae",
+        "description": "Kosrae"
+      },
+      {
+        "id": "Pacific/Pohnpei",
+        "label": "Micronesia – Pohnpei",
+        "description": "Pohnpei/Ponape"
+      },
+      {
+        "id": "Pacific/Nauru",
+        "label": "Nauru – Nauru",
+        "description": "Pacific/Nauru"
+      },
+      {
+        "id": "Pacific/Noumea",
+        "label": "New Caledonia – Noumea",
+        "description": "Pacific/Noumea"
+      },
+      {
+        "id": "Pacific/Chatham",
+        "label": "New Zealand – Chatham",
+        "description": "Chatham Islands"
+      },
+      {
+        "id": "Pacific/Norfolk",
+        "label": "Norfolk Island – Norfolk",
+        "description": "Pacific/Norfolk"
+      },
+      {
+        "id": "Pacific/Saipan",
+        "label": "Northern Mariana Islands – Saipan",
+        "description": "Pacific/Saipan"
+      },
+      {
+        "id": "Pacific/Palau",
+        "label": "Palau – Palau",
+        "description": "Pacific/Palau"
+      },
+      {
+        "id": "Pacific/Bougainville",
+        "label": "Papua New Guinea – Bougainville",
+        "description": "Bougainville"
+      },
+      {
+        "id": "Pacific/Port_Moresby",
+        "label": "Papua New Guinea – Port Moresby",
+        "description": "most of Papua New Guinea"
+      },
+      {
+        "id": "Pacific/Guadalcanal",
+        "label": "Solomon Islands – Guadalcanal",
+        "description": "Pacific/Guadalcanal"
+      },
+      {
+        "id": "Pacific/Funafuti",
+        "label": "Tuvalu – Funafuti",
+        "description": "Pacific/Funafuti"
+      },
+      {
+        "id": "Pacific/Efate",
+        "label": "Vanuatu – Efate",
+        "description": "Pacific/Efate"
+      },
+      {
+        "id": "Pacific/Wallis",
+        "label": "Wallis & Futuna – Wallis",
+        "description": "Pacific/Wallis"
+      }
+    ]
+  },
+  {
+    "id": "pac_e",
+    "label": "🌊 Central & Eastern Pacific",
+    "description": "Samoa, Tahiti, Kiribati, Cook Islands",
+    "zones": [
+      {
+        "id": "Pacific/Rarotonga",
+        "label": "Cook Islands – Rarotonga",
+        "description": "Pacific/Rarotonga"
+      },
+      {
+        "id": "Pacific/Gambier",
+        "label": "French Polynesia – Gambier",
+        "description": "Gambier Islands"
+      },
+      {
+        "id": "Pacific/Marquesas",
+        "label": "French Polynesia – Marquesas",
+        "description": "Marquesas Islands"
+      },
+      {
+        "id": "Pacific/Tahiti",
+        "label": "French Polynesia – Tahiti",
+        "description": "Society Islands"
+      },
+      {
+        "id": "Pacific/Kanton",
+        "label": "Kiribati – Kanton",
+        "description": "Phoenix Islands"
+      },
+      {
+        "id": "Pacific/Kiritimati",
+        "label": "Kiribati – Kiritimati",
+        "description": "Line Islands"
+      },
+      {
+        "id": "Pacific/Tarawa",
+        "label": "Kiribati – Tarawa",
+        "description": "Gilbert Islands"
+      },
+      {
+        "id": "Pacific/Niue",
+        "label": "Niue – Niue",
+        "description": "Pacific/Niue"
+      },
+      {
+        "id": "Pacific/Pitcairn",
+        "label": "Pitcairn – Pitcairn",
+        "description": "Pacific/Pitcairn"
+      },
+      {
+        "id": "Pacific/Pago_Pago",
+        "label": "Samoa (American) – Pago Pago",
+        "description": "Pacific/Pago Pago"
+      },
+      {
+        "id": "Pacific/Apia",
+        "label": "Samoa (western) – Apia",
+        "description": "Pacific/Apia"
+      },
+      {
+        "id": "Pacific/Fakaofo",
+        "label": "Tokelau – Fakaofo",
+        "description": "Pacific/Fakaofo"
+      },
+      {
+        "id": "Pacific/Tongatapu",
+        "label": "Tonga – Tongatapu",
+        "description": "Pacific/Tongatapu"
+      },
+      {
+        "id": "Pacific/Midway",
+        "label": "US minor outlying islands – Midway",
+        "description": "Midway Islands"
+      },
+      {
+        "id": "Pacific/Wake",
+        "label": "US minor outlying islands – Wake",
+        "description": "Wake Island"
+      }
+    ]
+  },
+  {
+    "id": "us_e",
+    "label": "🇺🇸 USA – Eastern & Central",
+    "description": "New York, Chicago, Indiana, Michigan",
+    "zones": [
+      {
+        "id": "America/New_York",
+        "label": "Eastern Time – New York",
+        "description": "Eastern (most areas)"
+      },
+      {
+        "id": "America/Chicago",
+        "label": "Central Time – Chicago",
+        "description": "Central (most areas)"
+      },
+      {
+        "id": "America/North_Dakota/Beulah",
+        "label": "United States – Beulah",
+        "description": "Central - ND (Mercer)"
+      },
+      {
+        "id": "America/North_Dakota/Center",
+        "label": "United States – Center",
+        "description": "Central - ND (Oliver)"
+      },
+      {
+        "id": "America/Detroit",
+        "label": "United States – Detroit",
+        "description": "Eastern - MI (most areas)"
+      },
+      {
+        "id": "America/Indiana/Indianapolis",
+        "label": "United States – Indianapolis",
+        "description": "Eastern - IN (most areas)"
+      },
+      {
+        "id": "America/Indiana/Knox",
+        "label": "United States – Knox",
+        "description": "Central - IN (Starke)"
+      },
+      {
+        "id": "America/Kentucky/Louisville",
+        "label": "United States – Louisville",
+        "description": "Eastern - KY (Louisville area)"
+      },
+      {
+        "id": "America/Indiana/Marengo",
+        "label": "United States – Marengo",
+        "description": "Eastern - IN (Crawford)"
+      },
+      {
+        "id": "America/Menominee",
+        "label": "United States – Menominee",
+        "description": "Central - MI (Wisconsin border)"
+      },
+      {
+        "id": "America/Kentucky/Monticello",
+        "label": "United States – Monticello",
+        "description": "Eastern - KY (Wayne)"
+      },
+      {
+        "id": "America/North_Dakota/New_Salem",
+        "label": "United States – New Salem",
+        "description": "Central - ND (Morton rural)"
+      },
+      {
+        "id": "America/Indiana/Petersburg",
+        "label": "United States – Petersburg",
+        "description": "Eastern - IN (Pike)"
+      },
+      {
+        "id": "America/Indiana/Tell_City",
+        "label": "United States – Tell City",
+        "description": "Central - IN (Perry)"
+      },
+      {
+        "id": "America/Indiana/Vevay",
+        "label": "United States – Vevay",
+        "description": "Eastern - IN (Switzerland)"
+      },
+      {
+        "id": "America/Indiana/Vincennes",
+        "label": "United States – Vincennes",
+        "description": "Eastern - IN (Da, Du, K, Mn)"
+      },
+      {
+        "id": "America/Indiana/Winamac",
+        "label": "United States – Winamac",
+        "description": "Eastern - IN (Pulaski)"
+      }
+    ]
+  },
+  {
+    "id": "us_w",
+    "label": "🇺🇸 USA – Mountain, Pacific & Alaska",
+    "description": "Denver, Phoenix, LA, Alaska, Hawaii",
+    "zones": [
+      {
+        "id": "America/Denver",
+        "label": "Mountain Time – Denver",
+        "description": "Mountain (most areas)"
+      },
+      {
+        "id": "America/Phoenix",
+        "label": "Arizona – Phoenix (no DST)",
+        "description": "MST - AZ (except Navajo)"
+      },
+      {
+        "id": "America/Los_Angeles",
+        "label": "Pacific Time – Los Angeles",
+        "description": "Pacific"
+      },
+      {
+        "id": "America/Anchorage",
+        "label": "Alaska – Anchorage",
+        "description": "Alaska (most areas)"
+      },
+      {
+        "id": "Pacific/Honolulu",
+        "label": "Hawaii – Honolulu",
+        "description": "Hawaii"
+      },
+      {
+        "id": "America/Adak",
+        "label": "United States – Adak",
+        "description": "Alaska - western Aleutians"
+      },
+      {
+        "id": "America/Boise",
+        "label": "United States – Boise",
+        "description": "Mountain - ID (south), OR (east)"
+      },
+      {
+        "id": "America/Juneau",
+        "label": "United States – Juneau",
+        "description": "Alaska - Juneau area"
+      },
+      {
+        "id": "America/Metlakatla",
+        "label": "United States – Metlakatla",
+        "description": "Alaska - Annette Island"
+      },
+      {
+        "id": "America/Nome",
+        "label": "United States – Nome",
+        "description": "Alaska (west)"
+      },
+      {
+        "id": "America/Sitka",
+        "label": "United States – Sitka",
+        "description": "Alaska - Sitka area"
+      },
+      {
+        "id": "America/Yakutat",
+        "label": "United States – Yakutat",
+        "description": "Alaska - Yakutat"
+      }
+    ]
+  },
+  {
+    "id": "ca",
+    "label": "🇨🇦 Canada",
+    "description": "Toronto, Vancouver, Halifax, Newfoundland",
+    "zones": [
+      {
+        "id": "America/Toronto",
+        "label": "Eastern Time – Toronto",
+        "description": "Eastern - ON & QC (most areas)"
+      },
+      {
+        "id": "America/Vancouver",
+        "label": "Vancouver / BC",
+        "description": "MST - BC (most areas)"
+      },
+      {
+        "id": "America/Winnipeg",
+        "label": "Central Time – Winnipeg",
+        "description": "EST - Manitoba, ON (northwest)"
+      },
+      {
+        "id": "America/Edmonton",
+        "label": "Edmonton / Alberta",
+        "description": "CST - AB, BC(E), NT(E), SK(W)"
+      },
+      {
+        "id": "America/Halifax",
+        "label": "Atlantic Time – Halifax",
+        "description": "Atlantic - NS (most areas), PE"
+      },
+      {
+        "id": "America/St_Johns",
+        "label": "Newfoundland – St John's",
+        "description": "Newfoundland, Labrador (SE)"
+      },
+      {
+        "id": "America/Atikokan",
+        "label": "Canada – Atikokan",
+        "description": "EST - ON (Atikokan), NU (Coral H)"
+      },
+      {
+        "id": "America/Blanc-Sablon",
+        "label": "Canada – Blanc-Sablon",
+        "description": "AST - QC (Lower North Shore)"
+      },
+      {
+        "id": "America/Cambridge_Bay",
+        "label": "Canada – Cambridge Bay",
+        "description": "Mountain - NU (west)"
+      },
+      {
+        "id": "America/Creston",
+        "label": "Canada – Creston",
+        "description": "MST - BC (Creston)"
+      },
+      {
+        "id": "America/Dawson",
+        "label": "Canada – Dawson",
+        "description": "MST - Yukon (west)"
+      },
+      {
+        "id": "America/Dawson_Creek",
+        "label": "Canada – Dawson Creek",
+        "description": "MST - BC (Dawson Cr, Ft St John)"
+      },
+      {
+        "id": "America/Fort_Nelson",
+        "label": "Canada – Fort Nelson",
+        "description": "MST - BC (Ft Nelson)"
+      },
+      {
+        "id": "America/Glace_Bay",
+        "label": "Canada – Glace Bay",
+        "description": "Atlantic - NS (Cape Breton)"
+      },
+      {
+        "id": "America/Goose_Bay",
+        "label": "Canada – Goose Bay",
+        "description": "Atlantic - Labrador (most areas)"
+      },
+      {
+        "id": "America/Inuvik",
+        "label": "Canada – Inuvik",
+        "description": "CST - NT (west)"
+      },
+      {
+        "id": "America/Iqaluit",
+        "label": "Canada – Iqaluit",
+        "description": "Eastern - NU (most areas)"
+      },
+      {
+        "id": "America/Moncton",
+        "label": "Canada – Moncton",
+        "description": "Atlantic - New Brunswick"
+      },
+      {
+        "id": "America/Rankin_Inlet",
+        "label": "Canada – Rankin Inlet",
+        "description": "Central - NU (central)"
+      },
+      {
+        "id": "America/Regina",
+        "label": "Canada – Regina",
+        "description": "CST - SK (most areas)"
+      },
+      {
+        "id": "America/Resolute",
+        "label": "Canada – Resolute",
+        "description": "Central - NU (Resolute)"
+      },
+      {
+        "id": "America/Swift_Current",
+        "label": "Canada – Swift Current",
+        "description": "CST - SK (midwest)"
+      },
+      {
+        "id": "America/Whitehorse",
+        "label": "Canada – Whitehorse",
+        "description": "MST - Yukon (east)"
+      }
+    ]
+  },
+  {
+    "id": "mx",
+    "label": "🇲🇽 Mexico & Central America",
+    "description": "Mexico City, Guatemala, Costa Rica, Panama",
+    "zones": [
+      {
+        "id": "America/Belize",
+        "label": "Belize – Belize",
+        "description": "America/Belize"
+      },
+      {
+        "id": "America/Costa_Rica",
+        "label": "Costa Rica – Costa Rica",
+        "description": "America/Costa Rica"
+      },
+      {
+        "id": "America/El_Salvador",
+        "label": "El Salvador – El Salvador",
+        "description": "America/El Salvador"
+      },
+      {
+        "id": "America/Guatemala",
+        "label": "Guatemala – Guatemala",
+        "description": "America/Guatemala"
+      },
+      {
+        "id": "America/Tegucigalpa",
+        "label": "Honduras – Tegucigalpa",
+        "description": "America/Tegucigalpa"
+      },
+      {
+        "id": "America/Bahia_Banderas",
+        "label": "Mexico – Bahia Banderas",
+        "description": "Bahia de Banderas"
+      },
+      {
+        "id": "America/Cancun",
+        "label": "Mexico – Cancun",
+        "description": "Quintana Roo"
+      },
+      {
+        "id": "America/Chihuahua",
+        "label": "Mexico – Chihuahua",
+        "description": "Chihuahua (most areas)"
+      },
+      {
+        "id": "America/Ciudad_Juarez",
+        "label": "Mexico – Ciudad Juarez",
+        "description": "Chihuahua (US border - west)"
+      },
+      {
+        "id": "America/Hermosillo",
+        "label": "Mexico – Hermosillo",
+        "description": "Sonora"
+      },
+      {
+        "id": "America/Matamoros",
+        "label": "Mexico – Matamoros",
+        "description": "Coahuila, Nuevo Leon, Tamaulipas (US border)"
+      },
+      {
+        "id": "America/Mazatlan",
+        "label": "Mexico – Mazatlan",
+        "description": "Baja California Sur, Nayarit (most areas), Sinaloa"
+      },
+      {
+        "id": "America/Merida",
+        "label": "Mexico – Merida",
+        "description": "Campeche, Yucatan"
+      },
+      {
+        "id": "America/Mexico_City",
+        "label": "Mexico – Mexico City",
+        "description": "Central Mexico"
+      },
+      {
+        "id": "America/Monterrey",
+        "label": "Mexico – Monterrey",
+        "description": "Durango; Coahuila, Nuevo Leon, Tamaulipas (most areas)"
+      },
+      {
+        "id": "America/Ojinaga",
+        "label": "Mexico – Ojinaga",
+        "description": "Chihuahua (US border - east)"
+      },
+      {
+        "id": "America/Tijuana",
+        "label": "Mexico – Tijuana",
+        "description": "Baja California"
+      },
+      {
+        "id": "America/Managua",
+        "label": "Nicaragua – Managua",
+        "description": "America/Managua"
+      },
+      {
+        "id": "America/Panama",
+        "label": "Panama – Panama",
+        "description": "America/Panama"
+      }
+    ]
+  },
+  {
+    "id": "car_a",
+    "label": "🏝️ Caribbean – A to J",
+    "description": "Anguilla through Jamaica",
+    "zones": [
+      {
+        "id": "America/Anguilla",
+        "label": "Anguilla – Anguilla",
+        "description": "America/Anguilla"
+      },
+      {
+        "id": "America/Antigua",
+        "label": "Antigua & Barbuda – Antigua",
+        "description": "America/Antigua"
+      },
+      {
+        "id": "America/Aruba",
+        "label": "Aruba – Aruba",
+        "description": "America/Aruba"
+      },
+      {
+        "id": "America/Nassau",
+        "label": "Bahamas – Nassau",
+        "description": "America/Nassau"
+      },
+      {
+        "id": "America/Barbados",
+        "label": "Barbados – Barbados",
+        "description": "America/Barbados"
+      },
+      {
+        "id": "America/Kralendijk",
+        "label": "Caribbean NL – Kralendijk",
+        "description": "America/Kralendijk"
+      },
+      {
+        "id": "America/Havana",
+        "label": "Cuba – Havana",
+        "description": "America/Havana"
+      },
+      {
+        "id": "America/Curacao",
+        "label": "Curaçao – Curacao",
+        "description": "America/Curacao"
+      },
+      {
+        "id": "America/Dominica",
+        "label": "Dominica – Dominica",
+        "description": "America/Dominica"
+      },
+      {
+        "id": "America/Santo_Domingo",
+        "label": "Dominican Republic – Santo Domingo",
+        "description": "America/Santo Domingo"
+      },
+      {
+        "id": "America/Grenada",
+        "label": "Grenada – Grenada",
+        "description": "America/Grenada"
+      },
+      {
+        "id": "America/Guadeloupe",
+        "label": "Guadeloupe – Guadeloupe",
+        "description": "America/Guadeloupe"
+      },
+      {
+        "id": "America/Port-au-Prince",
+        "label": "Haiti – Port-au-Prince",
+        "description": "America/Port-au-Prince"
+      },
+      {
+        "id": "America/Jamaica",
+        "label": "Jamaica – Jamaica",
+        "description": "America/Jamaica"
+      },
+      {
+        "id": "America/St_Barthelemy",
+        "label": "St Barthelemy – St Barthelemy",
+        "description": "America/St Barthelemy"
+      }
+    ]
+  },
+  {
+    "id": "car_k",
+    "label": "🏝️ Caribbean – K to V",
+    "description": "Cayman Islands through Virgin Islands",
+    "zones": [
+      {
+        "id": "America/Cayman",
+        "label": "Cayman Islands – Cayman",
+        "description": "America/Cayman"
+      },
+      {
+        "id": "America/Martinique",
+        "label": "Martinique – Martinique",
+        "description": "America/Martinique"
+      },
+      {
+        "id": "America/Montserrat",
+        "label": "Montserrat – Montserrat",
+        "description": "America/Montserrat"
+      },
+      {
+        "id": "America/Puerto_Rico",
+        "label": "Puerto Rico – Puerto Rico",
+        "description": "America/Puerto Rico"
+      },
+      {
+        "id": "America/St_Kitts",
+        "label": "St Kitts & Nevis – St Kitts",
+        "description": "America/St Kitts"
+      },
+      {
+        "id": "America/St_Lucia",
+        "label": "St Lucia – St Lucia",
+        "description": "America/St Lucia"
+      },
+      {
+        "id": "America/Lower_Princes",
+        "label": "St Maarten (Dutch) – Lower Princes",
+        "description": "America/Lower Princes"
+      },
+      {
+        "id": "America/Marigot",
+        "label": "St Martin (French) – Marigot",
+        "description": "America/Marigot"
+      },
+      {
+        "id": "America/St_Vincent",
+        "label": "St Vincent – St Vincent",
+        "description": "America/St Vincent"
+      },
+      {
+        "id": "America/Port_of_Spain",
+        "label": "Trinidad & Tobago – Port of Spain",
+        "description": "America/Port of Spain"
+      },
+      {
+        "id": "America/Grand_Turk",
+        "label": "Turks & Caicos Is – Grand Turk",
+        "description": "America/Grand Turk"
+      },
+      {
+        "id": "America/Tortola",
+        "label": "Virgin Islands (UK) – Tortola",
+        "description": "America/Tortola"
+      },
+      {
+        "id": "America/St_Thomas",
+        "label": "Virgin Islands (US) – St Thomas",
+        "description": "America/St Thomas"
+      }
+    ]
+  },
+  {
+    "id": "ar",
+    "label": "🌎 Southern South America",
+    "description": "Argentina, Chile, Paraguay, Uruguay",
+    "zones": [
+      {
+        "id": "America/Argentina/Buenos_Aires",
+        "label": "Argentina – Buenos Aires",
+        "description": "Buenos Aires (BA, CF)"
+      },
+      {
+        "id": "America/Argentina/Catamarca",
+        "label": "Argentina – Catamarca",
+        "description": "Catamarca (CT), Chubut (CH)"
+      },
+      {
+        "id": "America/Argentina/Cordoba",
+        "label": "Argentina – Cordoba",
+        "description": "Argentina (most areas: CB, CC, CN, ER, FM, MN, SE, SF)"
+      },
+      {
+        "id": "America/Argentina/Jujuy",
+        "label": "Argentina – Jujuy",
+        "description": "Jujuy (JY)"
+      },
+      {
+        "id": "America/Argentina/La_Rioja",
+        "label": "Argentina – La Rioja",
+        "description": "La Rioja (LR)"
+      },
+      {
+        "id": "America/Argentina/Mendoza",
+        "label": "Argentina – Mendoza",
+        "description": "Mendoza (MZ)"
+      },
+      {
+        "id": "America/Argentina/Rio_Gallegos",
+        "label": "Argentina – Rio Gallegos",
+        "description": "Santa Cruz (SC)"
+      },
+      {
+        "id": "America/Argentina/Salta",
+        "label": "Argentina – Salta",
+        "description": "Salta (SA, LP, NQ, RN)"
+      },
+      {
+        "id": "America/Argentina/San_Juan",
+        "label": "Argentina – San Juan",
+        "description": "San Juan (SJ)"
+      },
+      {
+        "id": "America/Argentina/San_Luis",
+        "label": "Argentina – San Luis",
+        "description": "San Luis (SL)"
+      },
+      {
+        "id": "America/Argentina/Tucuman",
+        "label": "Argentina – Tucuman",
+        "description": "Tucuman (TM)"
+      },
+      {
+        "id": "America/Argentina/Ushuaia",
+        "label": "Argentina – Ushuaia",
+        "description": "Tierra del Fuego (TF)"
+      },
+      {
+        "id": "America/Coyhaique",
+        "label": "Chile – Coyhaique",
+        "description": "Aysen Region"
+      },
+      {
+        "id": "Pacific/Easter",
+        "label": "Chile – Easter",
+        "description": "Easter Island"
+      },
+      {
+        "id": "America/Punta_Arenas",
+        "label": "Chile – Punta Arenas",
+        "description": "Magallanes Region"
+      },
+      {
+        "id": "America/Santiago",
+        "label": "Chile – Santiago",
+        "description": "most of Chile"
+      },
+      {
+        "id": "America/Asuncion",
+        "label": "Paraguay – Asuncion",
+        "description": "America/Asuncion"
+      },
+      {
+        "id": "America/Montevideo",
+        "label": "Uruguay – Montevideo",
+        "description": "America/Montevideo"
+      }
+    ]
+  },
+  {
+    "id": "br",
+    "label": "🇧🇷 Brazil",
+    "description": "São Paulo, Manaus, Recife, Brasília",
+    "zones": [
+      {
+        "id": "America/Araguaina",
+        "label": "Brazil – Araguaina",
+        "description": "Tocantins"
+      },
+      {
+        "id": "America/Bahia",
+        "label": "Brazil – Bahia",
+        "description": "Bahia"
+      },
+      {
+        "id": "America/Belem",
+        "label": "Brazil – Belem",
+        "description": "Para (east), Amapa"
+      },
+      {
+        "id": "America/Boa_Vista",
+        "label": "Brazil – Boa Vista",
+        "description": "Roraima"
+      },
+      {
+        "id": "America/Campo_Grande",
+        "label": "Brazil – Campo Grande",
+        "description": "Mato Grosso do Sul"
+      },
+      {
+        "id": "America/Cuiaba",
+        "label": "Brazil – Cuiaba",
+        "description": "Mato Grosso"
+      },
+      {
+        "id": "America/Eirunepe",
+        "label": "Brazil – Eirunepe",
+        "description": "Amazonas (west)"
+      },
+      {
+        "id": "America/Fortaleza",
+        "label": "Brazil – Fortaleza",
+        "description": "Brazil (northeast: MA, PI, CE, RN, PB)"
+      },
+      {
+        "id": "America/Maceio",
+        "label": "Brazil – Maceio",
+        "description": "Alagoas, Sergipe"
+      },
+      {
+        "id": "America/Manaus",
+        "label": "Brazil – Manaus",
+        "description": "Amazonas (east)"
+      },
+      {
+        "id": "America/Noronha",
+        "label": "Brazil – Noronha",
+        "description": "Atlantic islands"
+      },
+      {
+        "id": "America/Porto_Velho",
+        "label": "Brazil – Porto Velho",
+        "description": "Rondonia"
+      },
+      {
+        "id": "America/Recife",
+        "label": "Brazil – Recife",
+        "description": "Pernambuco"
+      },
+      {
+        "id": "America/Rio_Branco",
+        "label": "Brazil – Rio Branco",
+        "description": "Acre"
+      },
+      {
+        "id": "America/Santarem",
+        "label": "Brazil – Santarem",
+        "description": "Para (west)"
+      },
+      {
+        "id": "America/Sao_Paulo",
+        "label": "Brazil – Sao Paulo",
+        "description": "Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS)"
+      }
+    ]
+  },
+  {
+    "id": "sa",
+    "label": "🌎 Northern South America",
+    "description": "Colombia, Ecuador, Peru, Bolivia, Venezuela",
+    "zones": [
+      {
+        "id": "America/La_Paz",
+        "label": "Bolivia – La Paz",
+        "description": "America/La Paz"
+      },
+      {
+        "id": "America/Bogota",
+        "label": "Colombia – Bogota",
+        "description": "America/Bogota"
+      },
+      {
+        "id": "Pacific/Galapagos",
+        "label": "Ecuador – Galapagos",
+        "description": "Galapagos Islands"
+      },
+      {
+        "id": "America/Guayaquil",
+        "label": "Ecuador – Guayaquil",
+        "description": "Ecuador (mainland)"
+      },
+      {
+        "id": "America/Cayenne",
+        "label": "French Guiana – Cayenne",
+        "description": "America/Cayenne"
+      },
+      {
+        "id": "America/Guyana",
+        "label": "Guyana – Guyana",
+        "description": "America/Guyana"
+      },
+      {
+        "id": "America/Lima",
+        "label": "Peru – Lima",
+        "description": "America/Lima"
+      },
+      {
+        "id": "America/Paramaribo",
+        "label": "Suriname – Paramaribo",
+        "description": "America/Paramaribo"
+      },
+      {
+        "id": "America/Caracas",
+        "label": "Venezuela – Caracas",
+        "description": "America/Caracas"
+      }
+    ]
+  },
+  {
+    "id": "eu_n",
+    "label": "🇬🇧 Europe – North & West",
+    "description": "UK, Ireland, France, Germany, Nordic countries",
+    "zones": [
+      {
+        "id": "Europe/London",
+        "label": "United Kingdom – London",
+        "description": "Europe/London"
+      },
+      {
+        "id": "Europe/Vienna",
+        "label": "Austria – Vienna",
+        "description": "Europe/Vienna"
+      },
+      {
+        "id": "Europe/Brussels",
+        "label": "Belgium – Brussels",
+        "description": "Europe/Brussels"
+      },
+      {
+        "id": "Europe/Copenhagen",
+        "label": "Denmark – Copenhagen",
+        "description": "Europe/Copenhagen"
+      },
+      {
+        "id": "Atlantic/Faroe",
+        "label": "Faroe Islands – Faroe",
+        "description": "Atlantic/Faroe"
+      },
+      {
+        "id": "Europe/Helsinki",
+        "label": "Finland – Helsinki",
+        "description": "Europe/Helsinki"
+      },
+      {
+        "id": "Europe/Paris",
+        "label": "France – Paris",
+        "description": "Europe/Paris"
+      },
+      {
+        "id": "Europe/Berlin",
+        "label": "Germany – Berlin",
+        "description": "most of Germany"
+      },
+      {
+        "id": "Europe/Busingen",
+        "label": "Germany – Busingen",
+        "description": "Busingen"
+      },
+      {
+        "id": "Europe/Guernsey",
+        "label": "Guernsey – Guernsey",
+        "description": "Europe/Guernsey"
+      },
+      {
+        "id": "Atlantic/Reykjavik",
+        "label": "Iceland – Reykjavik",
+        "description": "Atlantic/Reykjavik"
+      },
+      {
+        "id": "Europe/Dublin",
+        "label": "Ireland – Dublin",
+        "description": "Europe/Dublin"
+      },
+      {
+        "id": "Europe/Isle_of_Man",
+        "label": "Isle of Man – Isle of Man",
+        "description": "Europe/Isle of Man"
+      },
+      {
+        "id": "Europe/Jersey",
+        "label": "Jersey – Jersey",
+        "description": "Europe/Jersey"
+      },
+      {
+        "id": "Europe/Vaduz",
+        "label": "Liechtenstein – Vaduz",
+        "description": "Europe/Vaduz"
+      },
+      {
+        "id": "Europe/Luxembourg",
+        "label": "Luxembourg – Luxembourg",
+        "description": "Europe/Luxembourg"
+      },
+      {
+        "id": "Europe/Monaco",
+        "label": "Monaco – Monaco",
+        "description": "Europe/Monaco"
+      },
+      {
+        "id": "Europe/Amsterdam",
+        "label": "Netherlands – Amsterdam",
+        "description": "Europe/Amsterdam"
+      },
+      {
+        "id": "Europe/Oslo",
+        "label": "Norway – Oslo",
+        "description": "Europe/Oslo"
+      },
+      {
+        "id": "Arctic/Longyearbyen",
+        "label": "Svalbard & Jan Mayen – Longyearbyen",
+        "description": "Arctic/Longyearbyen"
+      },
+      {
+        "id": "Europe/Stockholm",
+        "label": "Sweden – Stockholm",
+        "description": "Europe/Stockholm"
+      },
+      {
+        "id": "Europe/Zurich",
+        "label": "Switzerland – Zurich",
+        "description": "Europe/Zurich"
+      },
+      {
+        "id": "Europe/Mariehamn",
+        "label": "Åland Islands – Mariehamn",
+        "description": "Europe/Mariehamn"
+      }
+    ]
+  },
+  {
+    "id": "eu_s",
+    "label": "🇪🇺 Europe – South & Central",
+    "description": "Spain, Portugal, Italy, Balkans, Central Europe",
+    "zones": [
+      {
+        "id": "Europe/Tirane",
+        "label": "Albania – Tirane",
+        "description": "Europe/Tirane"
+      },
+      {
+        "id": "Europe/Andorra",
+        "label": "Andorra – Andorra",
+        "description": "Europe/Andorra"
+      },
+      {
+        "id": "Europe/Sarajevo",
+        "label": "Bosnia & Herzegovina – Sarajevo",
+        "description": "Europe/Sarajevo"
+      },
+      {
+        "id": "Europe/Zagreb",
+        "label": "Croatia – Zagreb",
+        "description": "Europe/Zagreb"
+      },
+      {
+        "id": "Europe/Prague",
+        "label": "Czech Republic – Prague",
+        "description": "Europe/Prague"
+      },
+      {
+        "id": "Europe/Gibraltar",
+        "label": "Gibraltar – Gibraltar",
+        "description": "Europe/Gibraltar"
+      },
+      {
+        "id": "Europe/Athens",
+        "label": "Greece – Athens",
+        "description": "Europe/Athens"
+      },
+      {
+        "id": "Europe/Budapest",
+        "label": "Hungary – Budapest",
+        "description": "Europe/Budapest"
+      },
+      {
+        "id": "Europe/Rome",
+        "label": "Italy – Rome",
+        "description": "Europe/Rome"
+      },
+      {
+        "id": "Europe/Malta",
+        "label": "Malta – Malta",
+        "description": "Europe/Malta"
+      },
+      {
+        "id": "Europe/Podgorica",
+        "label": "Montenegro – Podgorica",
+        "description": "Europe/Podgorica"
+      },
+      {
+        "id": "Europe/Skopje",
+        "label": "North Macedonia – Skopje",
+        "description": "Europe/Skopje"
+      },
+      {
+        "id": "Europe/Warsaw",
+        "label": "Poland – Warsaw",
+        "description": "Europe/Warsaw"
+      },
+      {
+        "id": "Atlantic/Azores",
+        "label": "Portugal – Azores",
+        "description": "Azores"
+      },
+      {
+        "id": "Europe/Lisbon",
+        "label": "Portugal – Lisbon",
+        "description": "Portugal (mainland)"
+      },
+      {
+        "id": "Atlantic/Madeira",
+        "label": "Portugal – Madeira",
+        "description": "Madeira Islands"
+      },
+      {
+        "id": "Europe/San_Marino",
+        "label": "San Marino – San Marino",
+        "description": "Europe/San Marino"
+      },
+      {
+        "id": "Europe/Belgrade",
+        "label": "Serbia – Belgrade",
+        "description": "Europe/Belgrade"
+      },
+      {
+        "id": "Europe/Bratislava",
+        "label": "Slovakia – Bratislava",
+        "description": "Europe/Bratislava"
+      },
+      {
+        "id": "Europe/Ljubljana",
+        "label": "Slovenia – Ljubljana",
+        "description": "Europe/Ljubljana"
+      },
+      {
+        "id": "Atlantic/Canary",
+        "label": "Spain – Canary",
+        "description": "Canary Islands"
+      },
+      {
+        "id": "Europe/Madrid",
+        "label": "Spain – Madrid",
+        "description": "Spain (mainland)"
+      },
+      {
+        "id": "Europe/Vatican",
+        "label": "Vatican City – Vatican",
+        "description": "Europe/Vatican"
+      }
+    ]
+  },
+  {
+    "id": "eu_e",
+    "label": "🌍 Europe – East & Russia (west)",
+    "description": "Ukraine, Romania, Türkiye, Moscow, Baltic states",
+    "zones": [
+      {
+        "id": "Europe/Minsk",
+        "label": "Belarus – Minsk",
+        "description": "Europe/Minsk"
+      },
+      {
+        "id": "Europe/Sofia",
+        "label": "Bulgaria – Sofia",
+        "description": "Europe/Sofia"
+      },
+      {
+        "id": "Europe/Tallinn",
+        "label": "Estonia – Tallinn",
+        "description": "Europe/Tallinn"
+      },
+      {
+        "id": "Europe/Riga",
+        "label": "Latvia – Riga",
+        "description": "Europe/Riga"
+      },
+      {
+        "id": "Europe/Vilnius",
+        "label": "Lithuania – Vilnius",
+        "description": "Europe/Vilnius"
+      },
+      {
+        "id": "Europe/Chisinau",
+        "label": "Moldova – Chisinau",
+        "description": "Europe/Chisinau"
+      },
+      {
+        "id": "Europe/Bucharest",
+        "label": "Romania – Bucharest",
+        "description": "Europe/Bucharest"
+      },
+      {
+        "id": "Europe/Astrakhan",
+        "label": "Russia – Astrakhan",
+        "description": "MSK+01 - Astrakhan"
+      },
+      {
+        "id": "Europe/Kaliningrad",
+        "label": "Russia – Kaliningrad",
+        "description": "MSK-01 - Kaliningrad"
+      },
+      {
+        "id": "Europe/Kirov",
+        "label": "Russia – Kirov",
+        "description": "MSK+00 - Kirov"
+      },
+      {
+        "id": "Europe/Moscow",
+        "label": "Russia – Moscow",
+        "description": "MSK+00 - Moscow area"
+      },
+      {
+        "id": "Europe/Samara",
+        "label": "Russia – Samara",
+        "description": "MSK+01 - Samara, Udmurtia"
+      },
+      {
+        "id": "Europe/Saratov",
+        "label": "Russia – Saratov",
+        "description": "MSK+01 - Saratov"
+      },
+      {
+        "id": "Europe/Ulyanovsk",
+        "label": "Russia – Ulyanovsk",
+        "description": "MSK+01 - Ulyanovsk"
+      },
+      {
+        "id": "Europe/Volgograd",
+        "label": "Russia – Volgograd",
+        "description": "MSK+00 - Volgograd"
+      },
+      {
+        "id": "Europe/Istanbul",
+        "label": "Turkey – Istanbul",
+        "description": "Europe/Istanbul"
+      },
+      {
+        "id": "Europe/Kyiv",
+        "label": "Ukraine – Kyiv",
+        "description": "most of Ukraine"
+      },
+      {
+        "id": "Europe/Simferopol",
+        "label": "Ukraine – Simferopol",
+        "description": "Crimea"
+      }
+    ]
+  },
+  {
+    "id": "ru",
+    "label": "🇷🇺 Russia – Asia",
+    "description": "Siberia, Urals, Vladivostok, Kamchatka",
+    "zones": [
+      {
+        "id": "Asia/Anadyr",
+        "label": "Russia – Anadyr",
+        "description": "MSK+09 - Bering Sea"
+      },
+      {
+        "id": "Asia/Barnaul",
+        "label": "Russia – Barnaul",
+        "description": "MSK+04 - Altai"
+      },
+      {
+        "id": "Asia/Chita",
+        "label": "Russia – Chita",
+        "description": "MSK+06 - Zabaykalsky"
+      },
+      {
+        "id": "Asia/Irkutsk",
+        "label": "Russia – Irkutsk",
+        "description": "MSK+05 - Irkutsk, Buryatia"
+      },
+      {
+        "id": "Asia/Kamchatka",
+        "label": "Russia – Kamchatka",
+        "description": "MSK+09 - Kamchatka"
+      },
+      {
+        "id": "Asia/Khandyga",
+        "label": "Russia – Khandyga",
+        "description": "MSK+06 - Tomponsky, Ust-Maysky"
+      },
+      {
+        "id": "Asia/Krasnoyarsk",
+        "label": "Russia – Krasnoyarsk",
+        "description": "MSK+04 - Krasnoyarsk area"
+      },
+      {
+        "id": "Asia/Magadan",
+        "label": "Russia – Magadan",
+        "description": "MSK+08 - Magadan"
+      },
+      {
+        "id": "Asia/Novokuznetsk",
+        "label": "Russia – Novokuznetsk",
+        "description": "MSK+04 - Kemerovo"
+      },
+      {
+        "id": "Asia/Novosibirsk",
+        "label": "Russia – Novosibirsk",
+        "description": "MSK+04 - Novosibirsk"
+      },
+      {
+        "id": "Asia/Omsk",
+        "label": "Russia – Omsk",
+        "description": "MSK+03 - Omsk"
+      },
+      {
+        "id": "Asia/Sakhalin",
+        "label": "Russia – Sakhalin",
+        "description": "MSK+08 - Sakhalin Island"
+      },
+      {
+        "id": "Asia/Srednekolymsk",
+        "label": "Russia – Srednekolymsk",
+        "description": "MSK+08 - Sakha (E), N Kuril Is"
+      },
+      {
+        "id": "Asia/Tomsk",
+        "label": "Russia – Tomsk",
+        "description": "MSK+04 - Tomsk"
+      },
+      {
+        "id": "Asia/Ust-Nera",
+        "label": "Russia – Ust-Nera",
+        "description": "MSK+07 - Oymyakonsky"
+      },
+      {
+        "id": "Asia/Vladivostok",
+        "label": "Russia – Vladivostok",
+        "description": "MSK+07 - Amur River"
+      },
+      {
+        "id": "Asia/Yakutsk",
+        "label": "Russia – Yakutsk",
+        "description": "MSK+06 - Lena River"
+      },
+      {
+        "id": "Asia/Yekaterinburg",
+        "label": "Russia – Yekaterinburg",
+        "description": "MSK+02 - Urals"
+      }
+    ]
+  },
+  {
+    "id": "as_w",
+    "label": "🌏 West Asia / Middle East",
+    "description": "UAE, Israel, Iran, Iraq, Saudi Arabia, Cyprus",
+    "zones": [
+      {
+        "id": "Asia/Yerevan",
+        "label": "Armenia – Yerevan",
+        "description": "Asia/Yerevan"
+      },
+      {
+        "id": "Asia/Baku",
+        "label": "Azerbaijan – Baku",
+        "description": "Asia/Baku"
+      },
+      {
+        "id": "Asia/Bahrain",
+        "label": "Bahrain – Bahrain",
+        "description": "Asia/Bahrain"
+      },
+      {
+        "id": "Asia/Famagusta",
+        "label": "Cyprus – Famagusta",
+        "description": "Northern Cyprus"
+      },
+      {
+        "id": "Asia/Nicosia",
+        "label": "Cyprus – Nicosia",
+        "description": "most of Cyprus"
+      },
+      {
+        "id": "Asia/Tbilisi",
+        "label": "Georgia – Tbilisi",
+        "description": "Asia/Tbilisi"
+      },
+      {
+        "id": "Asia/Tehran",
+        "label": "Iran – Tehran",
+        "description": "Asia/Tehran"
+      },
+      {
+        "id": "Asia/Baghdad",
+        "label": "Iraq – Baghdad",
+        "description": "Asia/Baghdad"
+      },
+      {
+        "id": "Asia/Jerusalem",
+        "label": "Israel – Jerusalem",
+        "description": "Asia/Jerusalem"
+      },
+      {
+        "id": "Asia/Amman",
+        "label": "Jordan – Amman",
+        "description": "Asia/Amman"
+      },
+      {
+        "id": "Asia/Kuwait",
+        "label": "Kuwait – Kuwait",
+        "description": "Asia/Kuwait"
+      },
+      {
+        "id": "Asia/Beirut",
+        "label": "Lebanon – Beirut",
+        "description": "Asia/Beirut"
+      },
+      {
+        "id": "Asia/Muscat",
+        "label": "Oman – Muscat",
+        "description": "Asia/Muscat"
+      },
+      {
+        "id": "Asia/Gaza",
+        "label": "Palestine – Gaza",
+        "description": "Gaza Strip"
+      },
+      {
+        "id": "Asia/Hebron",
+        "label": "Palestine – Hebron",
+        "description": "West Bank"
+      },
+      {
+        "id": "Asia/Qatar",
+        "label": "Qatar – Qatar",
+        "description": "Asia/Qatar"
+      },
+      {
+        "id": "Asia/Riyadh",
+        "label": "Saudi Arabia – Riyadh",
+        "description": "Asia/Riyadh"
+      },
+      {
+        "id": "Asia/Damascus",
+        "label": "Syria – Damascus",
+        "description": "Asia/Damascus"
+      },
+      {
+        "id": "Asia/Dubai",
+        "label": "United Arab Emirates – Dubai",
+        "description": "Asia/Dubai"
+      },
+      {
+        "id": "Asia/Aden",
+        "label": "Yemen – Aden",
+        "description": "Asia/Aden"
+      }
+    ]
+  },
+  {
+    "id": "as_c",
+    "label": "🌏 Central & South Asia",
+    "description": "India, Pakistan, Bangladesh, Nepal, Kazakhstan",
+    "zones": [
+      {
+        "id": "Asia/Kolkata",
+        "label": "India – Kolkata / IST",
+        "description": "Asia/Kolkata"
+      },
+      {
+        "id": "Asia/Kabul",
+        "label": "Afghanistan – Kabul",
+        "description": "Asia/Kabul"
+      },
+      {
+        "id": "Asia/Dhaka",
+        "label": "Bangladesh – Dhaka",
+        "description": "Asia/Dhaka"
+      },
+      {
+        "id": "Asia/Thimphu",
+        "label": "Bhutan – Thimphu",
+        "description": "Asia/Thimphu"
+      },
+      {
+        "id": "Asia/Almaty",
+        "label": "Kazakhstan – Almaty",
+        "description": "most of Kazakhstan"
+      },
+      {
+        "id": "Asia/Aqtau",
+        "label": "Kazakhstan – Aqtau",
+        "description": "Mangghystau/Mankistau"
+      },
+      {
+        "id": "Asia/Aqtobe",
+        "label": "Kazakhstan – Aqtobe",
+        "description": "Aqtobe/Aktobe"
+      },
+      {
+        "id": "Asia/Atyrau",
+        "label": "Kazakhstan – Atyrau",
+        "description": "Atyrau/Atirau/Gur'yev"
+      },
+      {
+        "id": "Asia/Oral",
+        "label": "Kazakhstan – Oral",
+        "description": "West Kazakhstan"
+      },
+      {
+        "id": "Asia/Qostanay",
+        "label": "Kazakhstan – Qostanay",
+        "description": "Qostanay/Kostanay/Kustanay"
+      },
+      {
+        "id": "Asia/Qyzylorda",
+        "label": "Kazakhstan – Qyzylorda",
+        "description": "Qyzylorda/Kyzylorda/Kzyl-Orda"
+      },
+      {
+        "id": "Asia/Bishkek",
+        "label": "Kyrgyzstan – Bishkek",
+        "description": "Asia/Bishkek"
+      },
+      {
+        "id": "Asia/Kathmandu",
+        "label": "Nepal – Kathmandu",
+        "description": "Asia/Kathmandu"
+      },
+      {
+        "id": "Asia/Karachi",
+        "label": "Pakistan – Karachi",
+        "description": "Asia/Karachi"
+      },
+      {
+        "id": "Asia/Colombo",
+        "label": "Sri Lanka – Colombo",
+        "description": "Asia/Colombo"
+      },
+      {
+        "id": "Asia/Dushanbe",
+        "label": "Tajikistan – Dushanbe",
+        "description": "Asia/Dushanbe"
+      },
+      {
+        "id": "Asia/Ashgabat",
+        "label": "Turkmenistan – Ashgabat",
+        "description": "Asia/Ashgabat"
+      },
+      {
+        "id": "Asia/Samarkand",
+        "label": "Uzbekistan – Samarkand",
+        "description": "Uzbekistan (west)"
+      },
+      {
+        "id": "Asia/Tashkent",
+        "label": "Uzbekistan – Tashkent",
+        "description": "Uzbekistan (east)"
+      }
+    ]
+  },
+  {
+    "id": "as_e",
+    "label": "🌏 East & Southeast Asia",
+    "description": "China, Japan, Korea, Philippines, Indonesia",
+    "zones": [
+      {
+        "id": "Asia/Shanghai",
+        "label": "China – Shanghai / Beijing",
+        "description": "Beijing Time"
+      },
+      {
+        "id": "Asia/Tokyo",
+        "label": "Japan – Tokyo",
+        "description": "Asia/Tokyo"
+      },
+      {
+        "id": "Asia/Singapore",
+        "label": "Singapore",
+        "description": "Asia/Singapore"
+      },
+      {
+        "id": "Asia/Manila",
+        "label": "Philippines – Manila",
+        "description": "Asia/Manila"
+      },
+      {
+        "id": "Asia/Kuala_Lumpur",
+        "label": "Malaysia – Kuala Lumpur",
+        "description": "Malaysia (peninsula)"
+      },
+      {
+        "id": "Asia/Brunei",
+        "label": "Brunei – Brunei",
+        "description": "Asia/Brunei"
+      },
+      {
+        "id": "Asia/Phnom_Penh",
+        "label": "Cambodia – Phnom Penh",
+        "description": "Asia/Phnom Penh"
+      },
+      {
+        "id": "Asia/Urumqi",
+        "label": "China – Urumqi",
+        "description": "Xinjiang Time"
+      },
+      {
+        "id": "Asia/Dili",
+        "label": "East Timor – Dili",
+        "description": "Asia/Dili"
+      },
+      {
+        "id": "Asia/Hong_Kong",
+        "label": "Hong Kong – Hong Kong",
+        "description": "Asia/Hong Kong"
+      },
+      {
+        "id": "Asia/Jakarta",
+        "label": "Indonesia – Jakarta",
+        "description": "Java, Sumatra"
+      },
+      {
+        "id": "Asia/Jayapura",
+        "label": "Indonesia – Jayapura",
+        "description": "New Guinea (West Papua / Irian Jaya), Malukus/Moluccas"
+      },
+      {
+        "id": "Asia/Makassar",
+        "label": "Indonesia – Makassar",
+        "description": "Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west)"
+      },
+      {
+        "id": "Asia/Pontianak",
+        "label": "Indonesia – Pontianak",
+        "description": "Borneo (west, central)"
+      },
+      {
+        "id": "Asia/Pyongyang",
+        "label": "Korea (North) – Pyongyang",
+        "description": "Asia/Pyongyang"
+      },
+      {
+        "id": "Asia/Seoul",
+        "label": "Korea (South) – Seoul",
+        "description": "Asia/Seoul"
+      },
+      {
+        "id": "Asia/Vientiane",
+        "label": "Laos – Vientiane",
+        "description": "Asia/Vientiane"
+      },
+      {
+        "id": "Asia/Macau",
+        "label": "Macau – Macau",
+        "description": "Asia/Macau"
+      },
+      {
+        "id": "Asia/Kuching",
+        "label": "Malaysia – Kuching",
+        "description": "Sabah, Sarawak"
+      },
+      {
+        "id": "Asia/Hovd",
+        "label": "Mongolia – Hovd",
+        "description": "Bayan-Olgii, Hovd, Uvs"
+      },
+      {
+        "id": "Asia/Ulaanbaatar",
+        "label": "Mongolia – Ulaanbaatar",
+        "description": "most of Mongolia"
+      },
+      {
+        "id": "Asia/Yangon",
+        "label": "Myanmar (Burma) – Yangon",
+        "description": "Asia/Yangon"
+      },
+      {
+        "id": "Asia/Taipei",
+        "label": "Taiwan – Taipei",
+        "description": "Asia/Taipei"
+      },
+      {
+        "id": "Asia/Bangkok",
+        "label": "Thailand – Bangkok",
+        "description": "Asia/Bangkok"
+      },
+      {
+        "id": "Asia/Ho_Chi_Minh",
+        "label": "Vietnam – Ho Chi Minh",
+        "description": "Asia/Ho Chi Minh"
+      }
+    ]
+  },
+  {
+    "id": "af_n",
+    "label": "🌍 Africa – North & West",
+    "description": "Morocco, Egypt, Ghana, Senegal, Nigeria",
+    "zones": [
+      {
+        "id": "Africa/Algiers",
+        "label": "Algeria – Algiers",
+        "description": "Africa/Algiers"
+      },
+      {
+        "id": "Africa/Porto-Novo",
+        "label": "Benin – Porto-Novo",
+        "description": "Africa/Porto-Novo"
+      },
+      {
+        "id": "Africa/Ouagadougou",
+        "label": "Burkina Faso – Ouagadougou",
+        "description": "Africa/Ouagadougou"
+      },
+      {
+        "id": "Africa/Abidjan",
+        "label": "Côte d’Ivoire – Abidjan",
+        "description": "Africa/Abidjan"
+      },
+      {
+        "id": "Africa/Cairo",
+        "label": "Egypt – Cairo",
+        "description": "Africa/Cairo"
+      },
+      {
+        "id": "Africa/Banjul",
+        "label": "Gambia – Banjul",
+        "description": "Africa/Banjul"
+      },
+      {
+        "id": "Africa/Accra",
+        "label": "Ghana – Accra",
+        "description": "Africa/Accra"
+      },
+      {
+        "id": "Africa/Conakry",
+        "label": "Guinea – Conakry",
+        "description": "Africa/Conakry"
+      },
+      {
+        "id": "Africa/Bissau",
+        "label": "Guinea-Bissau – Bissau",
+        "description": "Africa/Bissau"
+      },
+      {
+        "id": "Africa/Monrovia",
+        "label": "Liberia – Monrovia",
+        "description": "Africa/Monrovia"
+      },
+      {
+        "id": "Africa/Tripoli",
+        "label": "Libya – Tripoli",
+        "description": "Africa/Tripoli"
+      },
+      {
+        "id": "Africa/Bamako",
+        "label": "Mali – Bamako",
+        "description": "Africa/Bamako"
+      },
+      {
+        "id": "Africa/Nouakchott",
+        "label": "Mauritania – Nouakchott",
+        "description": "Africa/Nouakchott"
+      },
+      {
+        "id": "Africa/Casablanca",
+        "label": "Morocco – Casablanca",
+        "description": "Africa/Casablanca"
+      },
+      {
+        "id": "Africa/Niamey",
+        "label": "Niger – Niamey",
+        "description": "Africa/Niamey"
+      },
+      {
+        "id": "Africa/Lagos",
+        "label": "Nigeria – Lagos",
+        "description": "Africa/Lagos"
+      },
+      {
+        "id": "Africa/Dakar",
+        "label": "Senegal – Dakar",
+        "description": "Africa/Dakar"
+      },
+      {
+        "id": "Africa/Juba",
+        "label": "South Sudan – Juba",
+        "description": "Africa/Juba"
+      },
+      {
+        "id": "Africa/Ceuta",
+        "label": "Spain – Ceuta",
+        "description": "Ceuta, Melilla"
+      },
+      {
+        "id": "Africa/Khartoum",
+        "label": "Sudan – Khartoum",
+        "description": "Africa/Khartoum"
+      },
+      {
+        "id": "Africa/Lome",
+        "label": "Togo – Lome",
+        "description": "Africa/Lome"
+      },
+      {
+        "id": "Africa/Tunis",
+        "label": "Tunisia – Tunis",
+        "description": "Africa/Tunis"
+      },
+      {
+        "id": "Africa/El_Aaiun",
+        "label": "Western Sahara – El Aaiun",
+        "description": "Africa/El Aaiun"
+      }
+    ]
+  },
+  {
+    "id": "af_c",
+    "label": "🌍 Africa – Central & East",
+    "description": "Congo, Cameroon, Kenya, Ethiopia, Tanzania",
+    "zones": [
+      {
+        "id": "Africa/Luanda",
+        "label": "Angola – Luanda",
+        "description": "Africa/Luanda"
+      },
+      {
+        "id": "Africa/Bujumbura",
+        "label": "Burundi – Bujumbura",
+        "description": "Africa/Bujumbura"
+      },
+      {
+        "id": "Africa/Douala",
+        "label": "Cameroon – Douala",
+        "description": "Africa/Douala"
+      },
+      {
+        "id": "Africa/Bangui",
+        "label": "Central African Rep. – Bangui",
+        "description": "Africa/Bangui"
+      },
+      {
+        "id": "Africa/Ndjamena",
+        "label": "Chad – Ndjamena",
+        "description": "Africa/Ndjamena"
+      },
+      {
+        "id": "Africa/Kinshasa",
+        "label": "Congo (Dem. Rep.) – Kinshasa",
+        "description": "Dem. Rep. of Congo (west)"
+      },
+      {
+        "id": "Africa/Lubumbashi",
+        "label": "Congo (Dem. Rep.) – Lubumbashi",
+        "description": "Dem. Rep. of Congo (east)"
+      },
+      {
+        "id": "Africa/Brazzaville",
+        "label": "Congo (Rep.) – Brazzaville",
+        "description": "Africa/Brazzaville"
+      },
+      {
+        "id": "Africa/Djibouti",
+        "label": "Djibouti – Djibouti",
+        "description": "Africa/Djibouti"
+      },
+      {
+        "id": "Africa/Malabo",
+        "label": "Equatorial Guinea – Malabo",
+        "description": "Africa/Malabo"
+      },
+      {
+        "id": "Africa/Asmara",
+        "label": "Eritrea – Asmara",
+        "description": "Africa/Asmara"
+      },
+      {
+        "id": "Africa/Addis_Ababa",
+        "label": "Ethiopia – Addis Ababa",
+        "description": "Africa/Addis Ababa"
+      },
+      {
+        "id": "Africa/Libreville",
+        "label": "Gabon – Libreville",
+        "description": "Africa/Libreville"
+      },
+      {
+        "id": "Africa/Nairobi",
+        "label": "Kenya – Nairobi",
+        "description": "Africa/Nairobi"
+      },
+      {
+        "id": "Africa/Kigali",
+        "label": "Rwanda – Kigali",
+        "description": "Africa/Kigali"
+      },
+      {
+        "id": "Africa/Sao_Tome",
+        "label": "Sao Tome & Principe – Sao Tome",
+        "description": "Africa/Sao Tome"
+      },
+      {
+        "id": "Africa/Freetown",
+        "label": "Sierra Leone – Freetown",
+        "description": "Africa/Freetown"
+      },
+      {
+        "id": "Africa/Mogadishu",
+        "label": "Somalia – Mogadishu",
+        "description": "Africa/Mogadishu"
+      },
+      {
+        "id": "Africa/Dar_es_Salaam",
+        "label": "Tanzania – Dar es Salaam",
+        "description": "Africa/Dar es Salaam"
+      },
+      {
+        "id": "Africa/Kampala",
+        "label": "Uganda – Kampala",
+        "description": "Africa/Kampala"
+      }
+    ]
+  },
+  {
+    "id": "af_s",
+    "label": "🌍 Africa – Southern",
+    "description": "South Africa, Botswana, Zimbabwe, Zambia",
+    "zones": [
+      {
+        "id": "Africa/Gaborone",
+        "label": "Botswana – Gaborone",
+        "description": "Africa/Gaborone"
+      },
+      {
+        "id": "Africa/Mbabane",
+        "label": "Eswatini (Swaziland) – Mbabane",
+        "description": "Africa/Mbabane"
+      },
+      {
+        "id": "Africa/Maseru",
+        "label": "Lesotho – Maseru",
+        "description": "Africa/Maseru"
+      },
+      {
+        "id": "Africa/Blantyre",
+        "label": "Malawi – Blantyre",
+        "description": "Africa/Blantyre"
+      },
+      {
+        "id": "Africa/Maputo",
+        "label": "Mozambique – Maputo",
+        "description": "Africa/Maputo"
+      },
+      {
+        "id": "Africa/Windhoek",
+        "label": "Namibia – Windhoek",
+        "description": "Africa/Windhoek"
+      },
+      {
+        "id": "Africa/Johannesburg",
+        "label": "South Africa – Johannesburg",
+        "description": "Africa/Johannesburg"
+      },
+      {
+        "id": "Africa/Lusaka",
+        "label": "Zambia – Lusaka",
+        "description": "Africa/Lusaka"
+      },
+      {
+        "id": "Africa/Harare",
+        "label": "Zimbabwe – Harare",
+        "description": "Africa/Harare"
+      }
+    ]
+  },
+  {
+    "id": "islands",
+    "label": "🌊 Atlantic & Indian Ocean",
+    "description": "Greenland, Mauritius, Maldives, Bermuda, islands",
+    "zones": [
+      {
+        "id": "Atlantic/Bermuda",
+        "label": "Bermuda – Bermuda",
+        "description": "Atlantic/Bermuda"
+      },
+      {
+        "id": "Indian/Chagos",
+        "label": "British Indian Ocean Territory – Chagos",
+        "description": "Indian/Chagos"
+      },
+      {
+        "id": "Atlantic/Cape_Verde",
+        "label": "Cape Verde – Cape Verde",
+        "description": "Atlantic/Cape Verde"
+      },
+      {
+        "id": "Indian/Comoro",
+        "label": "Comoros – Comoro",
+        "description": "Indian/Comoro"
+      },
+      {
+        "id": "Atlantic/Stanley",
+        "label": "Falkland Islands – Stanley",
+        "description": "Atlantic/Stanley"
+      },
+      {
+        "id": "Indian/Kerguelen",
+        "label": "French S. Terr. – Kerguelen",
+        "description": "Indian/Kerguelen"
+      },
+      {
+        "id": "America/Danmarkshavn",
+        "label": "Greenland – Danmarkshavn",
+        "description": "National Park (east coast)"
+      },
+      {
+        "id": "America/Nuuk",
+        "label": "Greenland – Nuuk",
+        "description": "most of Greenland"
+      },
+      {
+        "id": "America/Scoresbysund",
+        "label": "Greenland – Scoresbysund",
+        "description": "Scoresbysund/Ittoqqortoormiit"
+      },
+      {
+        "id": "America/Thule",
+        "label": "Greenland – Thule",
+        "description": "Thule/Pituffik"
+      },
+      {
+        "id": "Indian/Antananarivo",
+        "label": "Madagascar – Antananarivo",
+        "description": "Indian/Antananarivo"
+      },
+      {
+        "id": "Indian/Maldives",
+        "label": "Maldives – Maldives",
+        "description": "Indian/Maldives"
+      },
+      {
+        "id": "Indian/Mauritius",
+        "label": "Mauritius – Mauritius",
+        "description": "Indian/Mauritius"
+      },
+      {
+        "id": "Indian/Mayotte",
+        "label": "Mayotte – Mayotte",
+        "description": "Indian/Mayotte"
+      },
+      {
+        "id": "Indian/Reunion",
+        "label": "Réunion – Reunion",
+        "description": "Indian/Reunion"
+      },
+      {
+        "id": "Indian/Mahe",
+        "label": "Seychelles – Mahe",
+        "description": "Indian/Mahe"
+      },
+      {
+        "id": "Atlantic/South_Georgia",
+        "label": "South Georgia & the South Sandwich Islands – South Georgia",
+        "description": "Atlantic/South Georgia"
+      },
+      {
+        "id": "Atlantic/St_Helena",
+        "label": "St Helena – St Helena",
+        "description": "Atlantic/St Helena"
+      },
+      {
+        "id": "America/Miquelon",
+        "label": "St Pierre & Miquelon – Miquelon",
+        "description": "America/Miquelon"
+      }
+    ]
+  },
+  {
+    "id": "polar",
+    "label": "🧊 Antarctica & UTC",
+    "description": "Antarctic stations or universal time",
+    "zones": [
+      {
+        "id": "Antarctica/Casey",
+        "label": "Antarctica – Casey",
+        "description": "Casey"
+      },
+      {
+        "id": "Antarctica/Davis",
+        "label": "Antarctica – Davis",
+        "description": "Davis"
+      },
+      {
+        "id": "Antarctica/DumontDUrville",
+        "label": "Antarctica – DumontDUrville",
+        "description": "Dumont-d'Urville"
+      },
+      {
+        "id": "Antarctica/Mawson",
+        "label": "Antarctica – Mawson",
+        "description": "Mawson"
+      },
+      {
+        "id": "Antarctica/McMurdo",
+        "label": "Antarctica – McMurdo",
+        "description": "New Zealand time - McMurdo, South Pole"
+      },
+      {
+        "id": "Antarctica/Palmer",
+        "label": "Antarctica – Palmer",
+        "description": "Palmer"
+      },
+      {
+        "id": "Antarctica/Rothera",
+        "label": "Antarctica – Rothera",
+        "description": "Rothera"
+      },
+      {
+        "id": "Antarctica/Syowa",
+        "label": "Antarctica – Syowa",
+        "description": "Syowa"
+      },
+      {
+        "id": "Antarctica/Troll",
+        "label": "Antarctica – Troll",
+        "description": "Troll"
+      },
+      {
+        "id": "Antarctica/Vostok",
+        "label": "Antarctica – Vostok",
+        "description": "Vostok"
+      },
+      {
+        "id": "Antarctica/Macquarie",
+        "label": "Australia – Macquarie",
+        "description": "Macquarie Island"
+      },
+      {
+        "id": "Etc/UTC",
+        "label": "UTC – Coordinated Universal Time",
+        "description": "Fixed UTC+00:00, no daylight saving"
+      }
+    ]
+  }
+]
